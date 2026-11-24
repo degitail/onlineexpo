@@ -184,8 +184,8 @@ const APPS = [
   "yt": "",
   "url": "https://degitail.github.io/yoshidotfun-degitail-/workshop.html#reserve",
   "sns": "degitaillab",
-  "votes": 1,
-  "pts": 0.92,
+  "votes": 2,
+  "pts": 1.23,
   "start": "2026/11/12 18:26:53",
   "battle": true
  },
@@ -244,4 +244,4 @@ const APPS = [
   "battle": true
  }
 ];
-const RECENT = [{"t": "11/17 23:30", "title": "3コマ食堂"}, {"t": "11/17 23:30", "title": "CourtDeck"}, {"t": "11/17 22:54", "title": "CourtDeck"}, {"t": "11/17 22:22", "title": "飲みゲー横丁"}, {"t": "11/17 21:46", "title": "四柱推命 AI鑑定"}];
+const RECENT = [{"t": "11/24 17:32", "title": "Your Persona"}, {"t": "11/17 23:30", "title": "3コマ食堂"}, {"t": "11/17 23:30", "title": "CourtDeck"}, {"t": "11/17 22:54", "title": "CourtDeck"}, {"t": "11/17 22:22", "title": "飲みゲー横丁"}];

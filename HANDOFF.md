@@ -178,3 +178,11 @@
 
 ## 2026-11-30 Claude Code
 - 結果発表を 12/1（火）20:00 に決定。時刻は apps.js の RESULT_AT 1か所で変更でき、トップのヘッダーとルールの日程表に反映される。
+
+## 2026-11-30 Claude Code（結果発表ページ）
+- 追加：result.html / result.js（ゲーム風：3位→1位、Claude Code→ChatGPT→投票→合計。最後に全作品の表と観点別内訳）。メニューに「結果発表」を追加。contest.html に換算式・協議の説明を追記。
+- 採点：Claude Code と ChatGPT(Codex) が別々に採点→互いの点と理由を見せ合って最終点（観点：アイデア/完成度/生成AIの使い方 各100、AIごとの点は平均）。経緯は work\_scoring\（prompt_r1/r2、out_r1_*、out_r2_*、scores.js）。
+- 合計＝Claude 30%＋ChatGPT 30%＋投票40%。投票点＝pts を最多の作品＝100点として比例。同点は票数。
+- **scores.js は未公開**（.git/info/exclude で除外中。サイトに無いので、20:00前は結果が漏れない）。発表時に `git add -f scores.js` して push する。公開前の確認は result.html?test。
+- 次にやること：12/1 の最終ビルド（締切後の票）を確認 → 20:00 までに scores.js を push。順位が変わるので、公開前にもう一度 ?test で確認。
+- 未解決：投票の時間重み（pts）は非公開のまま。透明性のため公開するかは未決。

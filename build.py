@@ -206,7 +206,7 @@ def page(a, nxt=()):
 <link rel="stylesheet" href="../style.css">
 </head>
 <body>
-<nav><a href="../index.html">展示作品</a><a href="../ranking.html">投票TOP10</a><a href="../contest.html">コンテストルール</a></nav>
+<nav><a href="../index.html">展示作品</a><a href="../ranking.html">投票TOP10</a><a href="../result.html">結果発表</a><a href="../contest.html">コンテストルール</a></nav>
 <main class="work">
   <div class="hero">{hero}{count}</div>
   <p class="viewers" data-id="{a['id']}"></p>

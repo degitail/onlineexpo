@@ -1,6 +1,10 @@
 // 応募フォームの URL（フォームを作ったら差し替える）。作品データ APPS は data.js（build.py が生成）
 const APPLY_URL = "https://docs.google.com/forms/d/e/1FAIpQLScEji_qMJN-BxBYaiNHoy4ybokrVzFev1Lb0x0jSaS6IVyVNw/viewform";
 
+// 結果発表の日時。変えるのはここだけ（トップとルールの表示が変わる）
+const RESULT_AT = new Date("2026-12-01T20:00:00+09:00");
+document.querySelectorAll(".result-at").forEach(e => e.textContent = RESULT_AT.toLocaleString("ja-JP", { timeZone:"Asia/Tokyo", month:"long", day:"numeric", weekday:"short", hour:"2-digit", minute:"2-digit" }));
+
 document.querySelectorAll(".apply").forEach(a => a.href = APPLY_URL);
 
 // rank を渡すと順位を表示する。投票バトル参加作品はサムネ右上に票数

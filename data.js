@@ -131,8 +131,8 @@ const APPS = [
   "yt": "",
   "url": "https://nomige-yokocho-play.vercel.app",
   "sns": "calpediem_design",
-  "votes": 2,
-  "pts": 1.22,
+  "votes": 5,
+  "pts": 1.59,
   "start": "2026/11/08 21:16:06",
   "battle": true
  },
@@ -244,4 +244,4 @@ const APPS = [
   "battle": true
  }
 ];
-const RECENT = [{"t": "11/24 17:32", "title": "Your Persona"}, {"t": "11/17 23:30", "title": "3コマ食堂"}, {"t": "11/17 23:30", "title": "CourtDeck"}, {"t": "11/17 22:54", "title": "CourtDeck"}, {"t": "11/17 22:22", "title": "飲みゲー横丁"}];
+const RECENT = [{"t": "11/30 01:54", "title": "飲みゲー横丁"}, {"t": "11/30 01:53", "title": "飲みゲー横丁"}, {"t": "11/30 01:51", "title": "飲みゲー横丁"}, {"t": "11/24 17:32", "title": "Your Persona"}, {"t": "11/17 23:30", "title": "3コマ食堂"}];
